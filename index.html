@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TheraAssist Scribe</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TheraAssist</h1>
+            <p class="tagline">Scribe</p>
+        </header>
+
+        <main>
+            <div class="upload-section">
+                <label for="audioInput" class="custom-upload">
+                    <input type="file" id="audioInput" accept="audio/*">
+                    <span>Upload audio</span>
+                </label>
+                <button id="recordBtn" class="record-btn">🎤 Start Session</button>
+                <button id="stopBtn" class="stop-btn" disabled>⏹️ Stop</button>
+            </div>
+
+            <div class="transcription-section">
+                <h2>Transcription Output</h2>
+                <textarea id="transcript" placeholder="Transcript will appear here..." readonly></textarea>
+            </div>
+
+            <div class="action-section">
+                <button id="sendBtn" class="send-btn" disabled>Transcribe</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Inspired by Berries Therapy &copy; 2025</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
